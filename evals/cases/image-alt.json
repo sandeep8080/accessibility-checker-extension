@@ -1,0 +1,7 @@
+{
+  "id": "IMG-01",
+  "rule": "image-alt",
+  "description": "Image tag should always have an alt attribute which describes the image",
+  "use_case": "<img src='https://exapmple.com/image.jpg' />",
+  "correct": "<img src='https://exapmple.com/image.jpg' alt='Description of the Image' />"
+}
